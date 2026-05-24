@@ -1,7 +1,7 @@
 # 14-4-2026
 # Trabajo Práctico – Relaciones de Jerarquía y Asociaciones en TypeScript
 
-## 1) Implementación en local
+ Implementación en local
 
 Primero se creó un proyecto TypeScript en Visual Studio Code utilizando Node.js.
 
@@ -39,7 +39,7 @@ npx ts-node index.ts
 
 ---
 
-# 2) Relaciones de jerarquía
+ Relaciones de jerarquía
 
 ## Herencia
 
@@ -76,7 +76,7 @@ class Alumno extends Persona {
 
 ---
 
-# 3) Implementación de todas las formas de asociación
+ Implementación de todas las formas de asociación
 
 ## Asociación
 
@@ -203,13 +203,7 @@ documento.generar(impresora);
 
 ---
 
-# 4) Desarrollo pegado en Google Sheets
-
-El desarrollo fue realizado y luego copiado en el documento solicitado de Google Sheets.
-
----
-
-# 5) Diferencia en tiempo de ejecución entre Composición y Agregación
+ Diferencia en tiempo de ejecución entre Composición y Agregación
 
 ## Composición
 
